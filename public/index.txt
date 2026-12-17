@@ -1,0 +1,5 @@
+<!DOCTYPE html>
+<html>
+<head><title>ARTICRAFT AI</title></head>
+<body><h1>ARTICRAFT AI SERVER</h1></body>
+</html>
