@@ -1,0 +1,11 @@
+{
+  "name": "articraft-visuals-backend",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^10.7.2"
+  }
+}
